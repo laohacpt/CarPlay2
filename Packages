@@ -126,6 +126,22 @@ Author: Mr Hac
 Name: CarPlayPro2
 
 Package: vn.mrhac.carplaypro2
+Version: 99.99-16
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-16_Standalone_iphoneos-arm64.deb
+Size: 455872
+MD5sum: 1b4d79c3620d16d6f0654f1a37d93ce2
+SHA1: bbe27c8620cdc145bb05f480a209dd1eab5b7a21
+SHA256: 9b61673244c75db09d2f4a8a40b97b00988d80fbc5d41f041219324d110c9e13
+Section: Tweaks
+Description: CarPlayPro2 - CarPlay voice buttons, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
 Version: 99.99-2
 Architecture: iphoneos-arm64
 Maintainer: Mr Hac
