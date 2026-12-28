@@ -1,0 +1,18 @@
+Origin: Mr Hac
+Label: CarPlayPro2
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64
+Components: main
+Description: CarPlayPro2 99.99 - Standalone GPS Beta
+Date: Mon, 28 Dec 2026 06:22:45 GMT
+MD5Sum:
+ a8d168aede3ba8813047599eef7108f3 750 Packages
+ faa26059226515a9b9fc8c81b2bfa2b9 555 Packages.bz2
+ bf3d1c8d029d2a1735d85d8f5fd82e8f 500 Packages.gz
+ cd11866981f6e8041c226386b533fd35 576 Packages.xz
+SHA256:
+ 5ba3c19cebacc1765dfa90146c5b2cf31bfa4402481fd32f0e507ecd8ef6538e 750 Packages
+ e8127ef02087a9e17b8012075d04b60a1ed5ead2302c651d9c3a3bf59aad4ac0 555 Packages.bz2
+ d09b51cf2dab099ccc05afa4598045deee95ebf307629ce834e53bb57f26f8fe 500 Packages.gz
+ a5f5ff6a65198fc05ccc72185e22f343b7f9b02fb9a081ea2dcc01f5b768a46a 576 Packages.xz
