@@ -1,10 +1,41 @@
 Package: vn.mrhac.carplaypro2
+Version: 99.99
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools
+Filename: CarPlayPro2_99.99_iphoneos-arm64.deb
+Size: 24928
+MD5sum: 76fd4394da280e6f919b037c20e2a281
+SHA1: 3712061ab423dc22fc15294c9910a1af946f6b96
+SHA256: fe6367078fc6e77157bfac13fb0442792a53efeea264665e9ccbcad0c9db728e
+Section: Utilities
+Description: Nhat ky GPS tren iPhone. Dung kem SidePlay. Khong nap ma vao SpringBoard. Rootless arm64.
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-1
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-1_Standalone_iphoneos-arm64.deb
+Size: 493448
+MD5sum: 85031094677b397c088b11582efd2f7f
+SHA1: 51ff7440a0debd5af11dee2082ef0953754bc15d
+SHA256: 99c9330ed4e27636dd4e44b12c8d4085dbe991b73887a46ba7fecbb0fc8c83d2
+Section: Tweaks
+Description: Standalone CarPlayPro2 with CarAir 2.5.5, automatic GPS journal and Google Maps. Beta.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
 Version: 99.99-10
 Architecture: iphoneos-arm64
 Maintainer: Mr Hac
 Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
-Filename: debs/CarPlayPro2_99.99-10_Standalone_iphoneos-arm64.deb
+Filename: CarPlayPro2_99.99-10_Standalone_iphoneos-arm64.deb
 Size: 418172
 MD5sum: f5d9b5982cde1c8832693a4742d26940
 SHA1: 405e409c6df2a6f5e5697c153e955ecfb13eb59d
@@ -13,4 +44,228 @@ Section: Tweaks
 Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
 Author: Mr Hac
 Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-11
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-11_Standalone_iphoneos-arm64.deb
+Size: 421044
+MD5sum: 856cedd5ec2cce5ce0eded84e5886ac2
+SHA1: 3d8787380524a63204b19988a7f3fbd9c32bd504
+SHA256: f730076dca29c3252a32f0ab26b5496e7c59bb3e4263b279c79b549e9fcc450b
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-12
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-12_Standalone_iphoneos-arm64.deb
+Size: 435484
+MD5sum: 1d3993b713f43d8d6a8d93ff13431a7f
+SHA1: 650c8caed715f41e4c4b27692800d52daef9f924
+SHA256: a3a5f9252815d6e9600b5002fad22b85362ad46101726613599ed92d4b6f51e5
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-13
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-13_Standalone_iphoneos-arm64.deb
+Size: 443584
+MD5sum: f3cb5c8935677ea448f2e81096f1dd98
+SHA1: d0d2e9757a826568c398a0e2ad0a3e579edf6142
+SHA256: 7c5e8a1a89e4ce7f645fd979e28df430e3f307e4ff1cf736c6d3849cf5679f98
+Section: Tweaks
+Description: CarPlayPro2 - AI Maps bridge, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-14
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-14_Standalone_iphoneos-arm64.deb
+Size: 450544
+MD5sum: 2b74dc1094ae2ac8c320ac564064440a
+SHA1: 735ac08d7cccae49345509f31b5af736944158fd
+SHA256: 402c2d2e3f07ed7cd2214d5c335e0ea1b4ea02d28641eb3f6963b26678da5c58
+Section: Tweaks
+Description: CarPlayPro2 - CarPlay voice buttons, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-15
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-15_Standalone_iphoneos-arm64.deb
+Size: 452784
+MD5sum: 0b9317b0ee42dc285f7c4d7ccfb904b4
+SHA1: dd94c613219dde9e1532b3e55511379143458945
+SHA256: 8d749eb4a5ce3dfbab677f580e381ede443b65a53771e69196f48ee274429f3d
+Section: Tweaks
+Description: CarPlayPro2 - CarPlay voice buttons, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-2
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-2_Standalone_iphoneos-arm64.deb
+Size: 495792
+MD5sum: 30f0b233c8bc61e2c66029f7ae7f2ae8
+SHA1: eaa6ab91cbf8b7aebff463619335887014cbd8fa
+SHA256: 7c0d62153c3a263758a2b4be20b81221009d4509097abfd3d316b4a90b165a30
+Section: Tweaks
+Description: CarAir exit controls for iPhone and CarPlay. Standalone CarPlayPro2 with CarAir 2.5.5, automatic GPS journal and Google Maps. Beta.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-3
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-3_Standalone_iphoneos-arm64.deb
+Size: 495112
+MD5sum: d639705e0a32c05d203b07e2675da4ae
+SHA1: 769d0daa66ee2d43b8a86eee6290f0cdfb347e62
+SHA256: 22e995ee58223ec558eec7bf4619e53598f149cdc3d9de97619cb29d2e203bab
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-4
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-4_Standalone_iphoneos-arm64.deb
+Size: 490684
+MD5sum: af459934aab163dd795d829bb7ab797d
+SHA1: ac8774a621c61d7f6aac002bdc99885866c5cfb4
+SHA256: ceee3c2d8e1c93f67064defa55d101e49cfa429566d8f47a8174c299ff5e9b9c
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-5
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-5_Standalone_iphoneos-arm64.deb
+Size: 484116
+MD5sum: 613a7413403ec1b20c02ccb024a7bc5c
+SHA1: b89f449bb21dd4d8a40a7497f88533a7e55abde2
+SHA256: ae2b3beaf861a5bcdf0c6de782b0e14eec0b6b492aaa7fcd34fdfe022c50bb92
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-6
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-6_Standalone_iphoneos-arm64.deb
+Size: 484164
+MD5sum: f989237b385056f3750f84837091160a
+SHA1: 88f7f202c4d4ec54ed8c22ea22027df8942775c2
+SHA256: d15975ad8fcb9372542872de11b4857bbb1bf3c7a5c5410572e59d6bbc0aa4a4
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-7
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-7_Standalone_iphoneos-arm64.deb
+Size: 484248
+MD5sum: 52a4eb07763f85e1de612848266ab584
+SHA1: 1924c2cfb096b77c9fcbbad37e87435d8dfc74db
+SHA256: b87c2fc24fccb0c781675fdba0cde56e8ad8d4b153ed5d8a5e5c014151878174
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-8
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-8_Standalone_iphoneos-arm64.deb
+Size: 486528
+MD5sum: 3f80ed45ad33e3be277710d881a5eb8f
+SHA1: 0ea81fe9ee383a2f6146477658e2e16994110292
+SHA256: dab2d2d1a4896fba063c9105104657eb7dfba2e84bd93196a943000c6e1c9150
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-9
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-9_Standalone_iphoneos-arm64.deb
+Size: 487888
+MD5sum: ce04c2f20f2b7a03929cb9674048ca2e
+SHA1: a70f256fb4400dd0bc45d13d6079e4d72e2c2922
+SHA256: 0e0d3def4dd617363a5788086ad6b371aedeb1eb911837ba55953b0f4fe410d2
+Section: Tweaks
+Description: CarPlayPro2 - compact settings, split screen, GPS journal and Google Maps.
+Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2.engine
+Version: 99.99
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: vn.mrhac.carplaypro2 (= 99.99), ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo
+Filename: CarPlayPro2_Engine_NO_SidePlay_99.99_iphoneos-arm64.deb
+Size: 466520
+MD5sum: 1210d1c48022571565e41b34b06337a2
+SHA1: ad07ff4eb3e5cfb0b8843f4bd9ff4404b858f2ed
+SHA256: 07c7fc05f4b7f98893a916e8f7bad7955032475ee6441d02c3297e8e1ee06c9a
+Section: Tweaks
+Description: Optional original CarAir 2.5.5 engine. Do NOT install with SidePlay. Never approve removing SidePlay to install this package.
+Author: CarAir Dev
+Name: CarPlayPro2 - Standalone Engine (NO SidePlay)
 
