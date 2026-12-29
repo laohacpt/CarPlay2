@@ -142,6 +142,54 @@ Author: Mr Hac
 Name: CarPlayPro2
 
 Package: vn.mrhac.carplaypro2
+Version: 99.99-17
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-17_Standalone_iphoneos-arm64.deb
+Size: 458456
+MD5sum: 2496af2c86fafdf87988a1a2edbaa959
+SHA1: 6412c5009270daa48dab9c1a94994d45c39b9517
+SHA256: d3ac2b27b86e740883e883715086e128bb8d708e04cb477ae724e67e0c4a0cb1
+Section: Tweaks
+Description: CarPlayPro2 - CarPlay voice buttons, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-18
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, com.carair.tweak, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-18_Standalone_iphoneos-arm64.deb
+Size: 461116
+MD5sum: 81592278f70f18aedd2c34efdb9b51df
+SHA1: d0ccebca23496d1a8b5ad6ee4c5b08385c20634e
+SHA256: 352c32aef6eaf1dab84d4df99052f3ac43f525f01dac02e091d71218c36d3937
+Section: Tweaks
+Description: CarPlayPro2 - CarPlay voice buttons, Vietnamese voice commands and adaptive GPS (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-19
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-19_Standalone_iphoneos-arm64.deb
+Size: 454876
+MD5sum: b782cb431eedb4463ee7dc4b6373b2aa
+SHA1: 1fcefbb58c0d95a9165dd7929683faecde10a6cd
+SHA256: debec2f7ca0cf2d0bc8a2f5d2ea00292f641dc9942a43822f98c68e21eb12f62
+Section: Tweaks
+Description: CarPlayPro2 - independent settings, trip history, GPS and on-demand voice (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
 Version: 99.99-2
 Architecture: iphoneos-arm64
 Maintainer: Mr Hac
@@ -155,6 +203,22 @@ SHA256: 7c0d62153c3a263758a2b4be20b81221009d4509097abfd3d316b4a90b165a30
 Section: Tweaks
 Description: CarAir exit controls for iPhone and CarPlay. Standalone CarPlayPro2 with CarAir 2.5.5, automatic GPS journal and Google Maps. Beta.
 Author: Mr Hac, CarAir Dev
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-20
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-20_Standalone_iphoneos-arm64.deb
+Size: 465128
+MD5sum: b8ee136b5d4f2cd28bce8c3be4f963fd
+SHA1: 639bcbc5834a0f9977cd006dea14d90fa19b0997
+SHA256: b26c5a0570b4f135abeefeb8644cb10d622195637e46cc94e178f89041f800a4
+Section: Tweaks
+Description: CarPlayPro2 - favorite layouts, Shortcuts, trip HUD and speed alerts (beta).
+Author: Mr Hac
 Name: CarPlayPro2
 
 Package: vn.mrhac.carplaypro2
