@@ -4,15 +4,15 @@ Suite: stable
 Codename: stable
 Architectures: iphoneos-arm64
 Components: main
-Description: CarPlayPro2 99.99 to 99.99-21 Rootless
-Date: Wed, 30 Dec 2026 13:03:39 GMT
+Description: CarPlayPro2 99.99 to 99.99-25 Rootless
+Date: Wed, 30 Dec 2026 14:23:39 GMT
 MD5Sum:
- b95ad7ba4946833341156f1c35b6a8f0 16671 Packages
- cc472f4066574e2780f1b78110d7eaad 3320 Packages.bz2
- 9dce1ead7e481193f41f3997e5f2fdb1 3216 Packages.gz
- e23f793645ae9a3ae0617db33c1441de 2992 Packages.xz
+ b1d52b3fed95844c06fe8102f053b041 19408 Packages
+ 1506a5ca5c69b9b306b44b2b410d66f7 3715 Packages.bz2
+ 7795ae0e41de369591ce6870e3d78742 3695 Packages.gz
+ 95898202d6bdf0888db789345229e7a3 3400 Packages.xz
 SHA256:
- 5c2231d1bd0a89685f3bdc0ed707565d76d22e7a0d8762e8756260d30a594f7e 16671 Packages
- 7291f49dbdc329e39bf811ac34801812881df4014ab17875d137eed9e718672a 3320 Packages.bz2
- 5e2db6c6cc46717a3982edf4f2aefc731052b7e8e048ea91d5cb1ac1099250f7 3216 Packages.gz
- 1e718c98bd48df43a70eeef9315f2b1d2bb2d97df6e187c4687c94344bc5178a 2992 Packages.xz
+ 54de9e2015beb29611970834da3d317012543ded181fef89134b7cddc35fbe21 19408 Packages
+ a82a8b3f9cfcb80c589145b4cd2460f6d1932be2c953df7dafab4c4156a12cc1 3715 Packages.bz2
+ 0a37aa72f623601275a1d7a2dba0b7f30c7860e44dbbe093fe3d7db49099f06e 3695 Packages.gz
+ 57b790bad1f7b6e5fa19afe39e8d6f6f6605e55d5b8ffe1f75591f9c86a6ea02 3400 Packages.xz
