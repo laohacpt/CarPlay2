@@ -222,6 +222,22 @@ Author: Mr Hac
 Name: CarPlayPro2
 
 Package: vn.mrhac.carplaypro2
+Version: 99.99-21
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-21_Standalone_iphoneos-arm64.deb
+Size: 467720
+MD5sum: 4261fafd7a49f18f13f291d1f5e237d6
+SHA1: 96cd4ef98a48b5e6ff653db26cd622fdf342743b
+SHA256: 910beb994aed4d51542a4bda6636faecec7a4f15bef491b65620ff22d657676a
+Section: Tweaks
+Description: CarPlayPro2 - favorite layouts, Shortcuts, trip HUD and speed alerts (beta).
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
 Version: 99.99-3
 Architecture: iphoneos-arm64
 Maintainer: Mr Hac
