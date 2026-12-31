@@ -4,13 +4,13 @@ Architecture: iphoneos-arm64
 Maintainer: Mr Hac
 Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
-Filename: CarPlayPro2_1.2.3_Standalone_iphoneos-arm64.deb
-Size: 1463464
-MD5sum: 9035e0dfbaca01e788c3321cceb793ed
-SHA1: a6699ea774ffb1a048163f65d2f246f9f87def21
-SHA256: f0ce11f4820bae520ac4d0ebaab05ea7418f0c627df4c3fcd9b6e24443866e3c
+Filename: CarPlayPro2_1.2.3_Core2.7.7_Standalone_iphoneos-arm64.deb
+Size: 1501204
+MD5sum: debef36b099af74d97216f802564af91
+SHA1: 5db75130aa81bc5a6bf523c5c6756c8eb64cd1e4
+SHA256: 174e51144e27b24224daced91b535bc3b29cbb77c90737e24ee9a6170d8b08f5
 Section: Tweaks
-Description: CarPlayPro2 - HUD, nhat ky chuyen di va toi uu RAM tu dong.
+Description: CarPlayPro2 - Lõi 2.7.7, HUD, nhật ký chuyến đi và tối ưu RAM tự động.
 Author: Mr Hac
 Name: CarPlayPro2
 
