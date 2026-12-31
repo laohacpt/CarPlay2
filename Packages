@@ -382,6 +382,54 @@ Author: Mr Hac, CarAir Dev
 Name: CarPlayPro2
 
 Package: vn.mrhac.carplaypro2
+Version: 99.99-30
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-30_Standalone_iphoneos-arm64.deb
+Size: 1266012
+MD5sum: 4e54947d1811a24ea9aaab578081ed0b
+SHA1: e5fa4d656c6d8103852f89a48722f22f931c7ed9
+SHA256: b5fd5848c01641b06167fb26855597149d9f078c0c43d81b166c9064fe061106
+Section: Tweaks
+Description: CarPlayPro2
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-31
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-31_Standalone_iphoneos-arm64.deb
+Size: 1443540
+MD5sum: 5861f13f3eb4c0d5abfe175f1f83ec77
+SHA1: 4100f3f8dd9eddaea268cc98f4f580cb0cac4768
+SHA256: 233eda7c9bdba33e316353c4952db8486669162710d27bc12346d2d97d0046a8
+Section: Tweaks
+Description: CarPlayPro2
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 99.99-32
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_99.99-32_Standalone_iphoneos-arm64.deb
+Size: 1459992
+MD5sum: 504fecd46b8f87dc2bd1cb89f43195a6
+SHA1: fbb9cba216ec993896c6900f7e0534c0860a75af
+SHA256: aa43b1a4888c3fab2ee7e940051f1512a07eede0cba8a6cb96f92ce826b14168
+Section: Tweaks
+Description: CarPlayPro2
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
 Version: 99.99-4
 Architecture: iphoneos-arm64
 Maintainer: Mr Hac
