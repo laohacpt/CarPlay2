@@ -4,13 +4,13 @@ Architecture: iphoneos-arm64
 Maintainer: Mr Hac
 Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
-Filename: CarPlayPro2_1.2.3_Core2.8.2_SportStart_Standalone_iphoneos-arm64.deb
-Size: 1838816
-MD5sum: 2eb72273787ae304422ff77a25168368
-SHA1: 8668188e773ca8b18d32baff7b9b9af5073dd782
-SHA256: f0ffad355a30bba07b73db1008a2503d620afa6169eced5a85d43b93f21e04d5
+Filename: CarPlayPro2_1.2.3_Core2.9.5_SportStart_iOSCalendar_DefaultMap_Standalone_iphoneos-arm64.deb
+Size: 1898800
+MD5sum: f627c2e22f14dc0e5bbb0562b7a09419
+SHA1: 96f346697f2f82a93593b3a5a7353b8bb88e0bca
+SHA256: dcf005a330ca64fb769f5520d49b63c5a04c419ee9f5c0d8e365260a25b8b249
 Section: Tweaks
-Description: CarPlayPro2 - Sport Start - Lõi 2.8.2, HUD, nhật ký chuyến đi và tối ưu RAM tự động.
+Description: CarPlayPro2 - Sport Start + Cốc Cốc Maps (ứng dụng iPhone) - Lõi 2.9.5, HUD, lịch iPhone và bản đồ mặc định và tối ưu RAM tự động.
 Author: Mr Hac
 Name: CarPlayPro2
 
@@ -22,9 +22,9 @@ Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolsta
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
 Filename: CarPlayPro2_1.2.3~core2.7.4_iphoneos-arm64.deb
 Size: 1463436
-MD5sum: 241840ea23dac14f5d509e3e7e6c4acd
-SHA1: 36518c889871f1dcff3e15a85941ae3c8e5a91c3
-SHA256: c33810b3d87cf49fc6e086d91b9f31952353ec955a3f88af7e83d38df008eda8
+MD5sum: 4d25662e98f2edcc1dfa96f83c33fb95
+SHA1: ae8ccba585140aa931569c21ed9828f36b6fec33
+SHA256: ea34b5ef8f6cd157fd881d4398c5d0ebea35e2c6bc5994b5452d55f6deb26202
 Section: Tweaks
 Description: CarPlayPro2 - Lõi 2.7.4 (bản lưu)
 Author: Mr Hac
@@ -38,9 +38,9 @@ Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolsta
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
 Filename: CarPlayPro2_1.2.3~core2.7.7_iphoneos-arm64.deb
 Size: 1501148
-MD5sum: 65f184455de746a38f11080ecb56ca7c
-SHA1: 6ae1bb59514ea5e73423c3999529ab12dfa1f3a9
-SHA256: a9ab1469cb94eca1fea6ebef11cf47612e96387ea44fbd68695d20c5c0473db0
+MD5sum: f22cdb34920c60ac5997bf636daa112b
+SHA1: 4e68bedaf60d68049e773ece6baee7f9fbcd2ca2
+SHA256: e6d34978fb7466fc75e05732cd0a4735adcb969bba9e38c7ab668d02faa2caae
 Section: Tweaks
 Description: CarPlayPro2 - Lõi 2.7.7 (bản lưu)
 Author: Mr Hac
@@ -54,9 +54,9 @@ Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolsta
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
 Filename: CarPlayPro2_1.2.3~core2.7.8_iphoneos-arm64.deb
 Size: 1512108
-MD5sum: f6788f642f0036414b6ed9b86800d7f7
-SHA1: 48c37d0061168bfd5e68d45cfaad52a3555875ef
-SHA256: 50e9b61e802965618183c73c0029703adb7c8a3085b7f8e863390ccc7b3c384c
+MD5sum: 5f9143693bdffeb95316786eb088ac15
+SHA1: f3b6f2c3fc5cd9d0b4a0b8c072b04e075e59c6d0
+SHA256: 2c81d040de3eb419937da03cee5fb66d2daafb9560b9f5ea9a24bbd57fc2ae87
 Section: Tweaks
 Description: CarPlayPro2 - Lõi 2.7.8 (bản lưu)
 Author: Mr Hac
@@ -69,12 +69,28 @@ Maintainer: Mr Hac
 Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
 Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
 Filename: CarPlayPro2_1.2.3~core2.8.0_iphoneos-arm64.deb
-Size: 1647188
-MD5sum: 43ada90c07447e210742b8b7bc1cb75c
-SHA1: ea23a76a00ea017283ae77100f8f6d2ee049724e
-SHA256: 8fb8154a680fbe6413729e18e0e7e5cb84ab7f45e0d274096f0f3c67754e6b79
+Size: 1647184
+MD5sum: 01d363536fcbd169fe80f66f53ebbfaf
+SHA1: ee58c7260d75e235eab58760ff72e2a85ffeeb2e
+SHA256: f188c2264396ea9c4ec6135125b1eb0c0db6e3413784cef8c09937714b15c121
 Section: Tweaks
 Description: CarPlayPro2 - Lõi 2.8.0 (bản lưu)
+Author: Mr Hac
+Name: CarPlayPro2
+
+Package: vn.mrhac.carplaypro2
+Version: 1.2.3~core2.8.2
+Architecture: iphoneos-arm64
+Maintainer: Mr Hac
+Depends: firmware (>= 15.0), uikittools, ellekit | mobilesubstrate | org.coolstar.libhooker, preferenceloader
+Conflicts: com.sideplay, com.sideplay2, vn.mrhac.airhac, com.roadduo.tweak, com.mrhac.karplayplo, vn.mrhac.carplaypro2.engine
+Filename: CarPlayPro2_1.2.3~core2.8.2_iphoneos-arm64.deb
+Size: 1841824
+MD5sum: 0167dd0a0e0b035158b9b6cf035ace62
+SHA1: dd9540efaacdb3d347523feeeed46c65cc059d06
+SHA256: 4f892fe7356b1e6a6c1332b2e16f599f68a276580cbff7eb0742f5667801087b
+Section: Tweaks
+Description: CarPlayPro2 - Lõi 2.8.2 (bản lưu)
 Author: Mr Hac
 Name: CarPlayPro2
 
